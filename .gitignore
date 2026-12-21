@@ -5,3 +5,14 @@
 .DS_Store
 /build
 /captures
+
+# Xcode
+xcuserdata/
+DerivedData/
+*.xcuserstate
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+InvestmentLedger/build/
