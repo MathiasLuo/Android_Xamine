@@ -1,0 +1,51 @@
+name: InvestmentLedger
+options:
+  bundleIdPrefix: com.mathiasluo
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+  developmentLanguage: zh-Hans
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    IPHONEOS_DEPLOYMENT_TARGET: "18.0"
+targets:
+  InvestmentLedger:
+    type: application
+    platform: iOS
+    sources:
+      - path: InvestmentLedger
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.mathiasluo.InvestmentLedger
+        PRODUCT_NAME: InvestmentLedger
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: 资产记录
+        INFOPLIST_KEY_CFBundleName: 资产记录
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.finance
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD: NO
+        CODE_SIGN_STYLE: Automatic
+    scheme:
+      testTargets:
+        - InvestmentLedgerTests
+  InvestmentLedgerTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: InvestmentLedgerTests
+    dependencies:
+      - target: InvestmentLedger
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.mathiasluo.InvestmentLedgerTests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/InvestmentLedger.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/InvestmentLedger"
+        BUNDLE_LOADER: "$(TEST_HOST)"

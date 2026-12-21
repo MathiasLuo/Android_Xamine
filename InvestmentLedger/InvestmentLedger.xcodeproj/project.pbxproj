@@ -1,0 +1,497 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0AF721A646BF92A6D6DF27CB /* OverviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E3FF56DC674490E60906D6D /* OverviewView.swift */; };
+		3FEB0838D9D47898012BAD09 /* LedgerModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF307697E71E129B7A63D8FB /* LedgerModels.swift */; };
+		55AF2B41013196A127EB4C17 /* AccountsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D869B8B69D1F6155B62C560 /* AccountsView.swift */; };
+		55F0F534F96D63C24AC6C847 /* InvestmentLedgerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57FF2A2A4B46C9739BD4EE36 /* InvestmentLedgerApp.swift */; };
+		59B6FBDDC6C35A49EDB1DC08 /* MoneyFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = D970F7A62EACF201D48D3045 /* MoneyFormat.swift */; };
+		67E6979499AA133F3759C413 /* PortfolioCalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACDA5DC08DE81FE1EFE5C750 /* PortfolioCalculatorTests.swift */; };
+		72045B1BE20D28E19F8E4B9A /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4A9A35907492053CA706E0A /* RootView.swift */; };
+		7CF0445682FFF5D669D89C6C /* PortfolioCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9B70DD2CEED097EB07F77C6 /* PortfolioCalculator.swift */; };
+		84830F846042FB4D57618ACC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E8BDF1BF1375B132B2BFC5E7 /* Assets.xcassets */; };
+		84EF3EA7EE0A1C73FF20C0C3 /* BalanceEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63F553D7130509641ADA335C /* BalanceEditorView.swift */; };
+		8618DF4D9E7FB9B20D61C1E1 /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC4FCE231E9C5EEA0A50A1CC /* WelcomeView.swift */; };
+		906808B96DDEF80548710F31 /* CurrentPeriodView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E50F767438D0B86C083ADD40 /* CurrentPeriodView.swift */; };
+		A72264951E53029EEECE51AD /* RateEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F56AE3A05A593FEA7D090C3 /* RateEditorView.swift */; };
+		C69D97A5B35BDD2E413D337C /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5A12191660C3B6ED14862D /* HistoryView.swift */; };
+		D6CC115F3D7CF087E8CE1326 /* LedgerStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A7170EC0D618FC2DC46A127 /* LedgerStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		669F170CEB3E47C2A6373AA2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 91BF87B36B4F45F0704966C5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B780088FC0986BF776BCC537;
+			remoteInfo = InvestmentLedger;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1D869B8B69D1F6155B62C560 /* AccountsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountsView.swift; sourceTree = "<group>"; };
+		2A7170EC0D618FC2DC46A127 /* LedgerStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LedgerStore.swift; sourceTree = "<group>"; };
+		57FF2A2A4B46C9739BD4EE36 /* InvestmentLedgerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InvestmentLedgerApp.swift; sourceTree = "<group>"; };
+		63F553D7130509641ADA335C /* BalanceEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BalanceEditorView.swift; sourceTree = "<group>"; };
+		7E3FF56DC674490E60906D6D /* OverviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewView.swift; sourceTree = "<group>"; };
+		83FAF990F5D6C76A66B431B8 /* InvestmentLedgerTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = InvestmentLedgerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8F56AE3A05A593FEA7D090C3 /* RateEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RateEditorView.swift; sourceTree = "<group>"; };
+		91B6E9B138C3C11325C658B7 /* InvestmentLedger.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = InvestmentLedger.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9C5A12191660C3B6ED14862D /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		A9B70DD2CEED097EB07F77C6 /* PortfolioCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortfolioCalculator.swift; sourceTree = "<group>"; };
+		ACDA5DC08DE81FE1EFE5C750 /* PortfolioCalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortfolioCalculatorTests.swift; sourceTree = "<group>"; };
+		B4A9A35907492053CA706E0A /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		D970F7A62EACF201D48D3045 /* MoneyFormat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoneyFormat.swift; sourceTree = "<group>"; };
+		E50F767438D0B86C083ADD40 /* CurrentPeriodView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrentPeriodView.swift; sourceTree = "<group>"; };
+		E8BDF1BF1375B132B2BFC5E7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FC4FCE231E9C5EEA0A50A1CC /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
+		FF307697E71E129B7A63D8FB /* LedgerModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LedgerModels.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		31CF607A78FD2B60C333A756 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				FF307697E71E129B7A63D8FB /* LedgerModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		6B09B88A16E183C431D6E0DA /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				2A7170EC0D618FC2DC46A127 /* LedgerStore.swift */,
+				D970F7A62EACF201D48D3045 /* MoneyFormat.swift */,
+				A9B70DD2CEED097EB07F77C6 /* PortfolioCalculator.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		8FF4FA08490EF683DC709E5B /* InvestmentLedgerTests */ = {
+			isa = PBXGroup;
+			children = (
+				ACDA5DC08DE81FE1EFE5C750 /* PortfolioCalculatorTests.swift */,
+			);
+			path = InvestmentLedgerTests;
+			sourceTree = "<group>";
+		};
+		9CD9266D1DC66AEC09EC22F7 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				1D869B8B69D1F6155B62C560 /* AccountsView.swift */,
+				63F553D7130509641ADA335C /* BalanceEditorView.swift */,
+				E50F767438D0B86C083ADD40 /* CurrentPeriodView.swift */,
+				9C5A12191660C3B6ED14862D /* HistoryView.swift */,
+				7E3FF56DC674490E60906D6D /* OverviewView.swift */,
+				8F56AE3A05A593FEA7D090C3 /* RateEditorView.swift */,
+				B4A9A35907492053CA706E0A /* RootView.swift */,
+				FC4FCE231E9C5EEA0A50A1CC /* WelcomeView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B1E7AC7529B757FC1B5E607A = {
+			isa = PBXGroup;
+			children = (
+				FDEEE734D7F9A10A44B8D6F8 /* InvestmentLedger */,
+				8FF4FA08490EF683DC709E5B /* InvestmentLedgerTests */,
+				EFA3FFCBF49B1CF956F4CF2B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EFA3FFCBF49B1CF956F4CF2B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				91B6E9B138C3C11325C658B7 /* InvestmentLedger.app */,
+				83FAF990F5D6C76A66B431B8 /* InvestmentLedgerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FDEEE734D7F9A10A44B8D6F8 /* InvestmentLedger */ = {
+			isa = PBXGroup;
+			children = (
+				E8BDF1BF1375B132B2BFC5E7 /* Assets.xcassets */,
+				57FF2A2A4B46C9739BD4EE36 /* InvestmentLedgerApp.swift */,
+				31CF607A78FD2B60C333A756 /* Models */,
+				6B09B88A16E183C431D6E0DA /* Support */,
+				9CD9266D1DC66AEC09EC22F7 /* Views */,
+			);
+			path = InvestmentLedger;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		96696382483BEE1BC6093762 /* InvestmentLedgerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9B97B757B1530FAEAC2F9380 /* Build configuration list for PBXNativeTarget "InvestmentLedgerTests" */;
+			buildPhases = (
+				4B50323B71CC89DCA086DCE5 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D4E9038716A2770D85FDCCDF /* PBXTargetDependency */,
+			);
+			name = InvestmentLedgerTests;
+			packageProductDependencies = (
+			);
+			productName = InvestmentLedgerTests;
+			productReference = 83FAF990F5D6C76A66B431B8 /* InvestmentLedgerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B780088FC0986BF776BCC537 /* InvestmentLedger */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8A61E629B3AF0C7EE1C0CE36 /* Build configuration list for PBXNativeTarget "InvestmentLedger" */;
+			buildPhases = (
+				B4826BDFF197C7DE27DED491 /* Sources */,
+				5D7797C828D10D4054602459 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = InvestmentLedger;
+			packageProductDependencies = (
+			);
+			productName = InvestmentLedger;
+			productReference = 91B6E9B138C3C11325C658B7 /* InvestmentLedger.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		91BF87B36B4F45F0704966C5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					B780088FC0986BF776BCC537 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = DA57B3D92264675DA5D7EDE5 /* Build configuration list for PBXProject "InvestmentLedger" */;
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = B1E7AC7529B757FC1B5E607A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EFA3FFCBF49B1CF956F4CF2B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B780088FC0986BF776BCC537 /* InvestmentLedger */,
+				96696382483BEE1BC6093762 /* InvestmentLedgerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5D7797C828D10D4054602459 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84830F846042FB4D57618ACC /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4B50323B71CC89DCA086DCE5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				67E6979499AA133F3759C413 /* PortfolioCalculatorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B4826BDFF197C7DE27DED491 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55AF2B41013196A127EB4C17 /* AccountsView.swift in Sources */,
+				84EF3EA7EE0A1C73FF20C0C3 /* BalanceEditorView.swift in Sources */,
+				906808B96DDEF80548710F31 /* CurrentPeriodView.swift in Sources */,
+				C69D97A5B35BDD2E413D337C /* HistoryView.swift in Sources */,
+				55F0F534F96D63C24AC6C847 /* InvestmentLedgerApp.swift in Sources */,
+				3FEB0838D9D47898012BAD09 /* LedgerModels.swift in Sources */,
+				D6CC115F3D7CF087E8CE1326 /* LedgerStore.swift in Sources */,
+				59B6FBDDC6C35A49EDB1DC08 /* MoneyFormat.swift in Sources */,
+				0AF721A646BF92A6D6DF27CB /* OverviewView.swift in Sources */,
+				7CF0445682FFF5D669D89C6C /* PortfolioCalculator.swift in Sources */,
+				A72264951E53029EEECE51AD /* RateEditorView.swift in Sources */,
+				72045B1BE20D28E19F8E4B9A /* RootView.swift in Sources */,
+				8618DF4D9E7FB9B20D61C1E1 /* WelcomeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D4E9038716A2770D85FDCCDF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B780088FC0986BF776BCC537 /* InvestmentLedger */;
+			targetProxy = 669F170CEB3E47C2A6373AA2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		65A7CC0A7DEF0E1838066AA1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "资产记录";
+				INFOPLIST_KEY_CFBundleName = "资产记录";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mathiasluo.InvestmentLedger;
+				PRODUCT_NAME = InvestmentLedger;
+				SDKROOT = iphoneos;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8ED339F17D33B39B14A06095 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D05F045F87EC53EBBDB0B9A5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DE6E1FDACCA51C1D6AF6747D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "资产记录";
+				INFOPLIST_KEY_CFBundleName = "资产记录";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mathiasluo.InvestmentLedger;
+				PRODUCT_NAME = InvestmentLedger;
+				SDKROOT = iphoneos;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F4178777E23126CF7D6E3065 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mathiasluo.InvestmentLedgerTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/InvestmentLedger.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/InvestmentLedger";
+			};
+			name = Debug;
+		};
+		FFF578D3FEC13503E9EFD5AC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mathiasluo.InvestmentLedgerTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/InvestmentLedger.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/InvestmentLedger";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8A61E629B3AF0C7EE1C0CE36 /* Build configuration list for PBXNativeTarget "InvestmentLedger" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DE6E1FDACCA51C1D6AF6747D /* Debug */,
+				65A7CC0A7DEF0E1838066AA1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9B97B757B1530FAEAC2F9380 /* Build configuration list for PBXNativeTarget "InvestmentLedgerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F4178777E23126CF7D6E3065 /* Debug */,
+				FFF578D3FEC13503E9EFD5AC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DA57B3D92264675DA5D7EDE5 /* Build configuration list for PBXProject "InvestmentLedger" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8ED339F17D33B39B14A06095 /* Debug */,
+				D05F045F87EC53EBBDB0B9A5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 91BF87B36B4F45F0704966C5 /* Project object */;
+}
